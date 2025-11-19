@@ -27,7 +27,7 @@ get_config() {
 }
 
 # Global configurations
-BACKUP_DIR="/tmp/backup"
+BACKUP_DIR=$(get_config '.backup_dir')
 BACKUP_INTERVAL_TIME=$(get_config '.backup_interval_time')
 BOT_TOKEN=$(get_config '.telegram.bot_token')
 CHAT_ID=$(get_config '.telegram.chat_id')
